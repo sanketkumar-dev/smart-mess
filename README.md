@@ -2,6 +2,8 @@
 
 A web app for hostel mess management with face recognition based attendance.
 
+**Live demo:** https://smart-mess-management-system-vmyv.onrender.com
+
 ## Features
 - Separate login for admin and students
 - Face registration and face recognition attendance, plus manual marking
