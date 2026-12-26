@@ -1,20 +1,27 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Smart Mess Management System
 
-# Run and deploy your AI Studio app
+A web app for hostel mess management with face recognition based attendance.
 
-This contains everything you need to run your app locally.
+## Features
+- Separate login for admin and students
+- Face registration and face recognition attendance, plus manual marking
+- Menu, notices, polls and complaints
+- Student and payment status management
+- Attendance analytics
+- Export of attendance and student records
 
-View your app in AI Studio: https://ai.studio/apps/0fd9843f-6d86-499f-84ab-16d6ae4101ec
+## Tech Stack
+Python, Flask, OpenCV, SQLite, HTML, CSS, JavaScript
 
 ## Run Locally
+```bash
+git clone https://github.com/sanketkumar-dev/smart-mess.git
+cd smart-mess
+pip install -r requirements.txt
+flask --app app run
+```
 
-**Prerequisites:**  Node.js
+## Team
+Sanket Kumar (Team Leader), Deepak Kumar, Abhishek Raj, Ayush Kumar
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+College exhibition project, CSE, Government Polytechnic Purnea.
